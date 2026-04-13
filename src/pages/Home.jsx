@@ -28,7 +28,7 @@ function Home() {
           <h2 className="ms-hero-title title-right-overflow"><span>Hello, <br /> I am<br /> <span className="name">&nbsp;Mabuto Panganai</span></span>
           </h2>
           <p className="ms-hero-detail">My journey into web design and development started with a love for both art and technology, which led me to pursue a career where I could blend these interests seamlessly.</p>
-          <a href="assets/img/portfolio/Panganai mabuto resume.pdf" target="_blank" className="ms-learn-more-right">
+          <a href="assets/img/portfolio/Panganai_mabuto_resume.pdf" target="_blank" className="ms-learn-more-right">
             <span className="text">Download CV</span>
           </a>
         </div>
