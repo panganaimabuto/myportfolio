@@ -11,10 +11,10 @@ function bootom() {
        ZefcoTech  </div>
       <div className="ms-social">
         <ul>
-          <li><a href="https://www.facebook.com/" target="_blank"><i className="fa fa-facebook" aria-hidden="true" /></a></li>
-          <li><a href="https://www.instagram.com/" target="_blank"><i className="fa fa-instagram" aria-hidden="true" /></a></li>
-          <li><a href="https://twitter.com/" target="_blank"><i className="fa fa-twitter" aria-hidden="true" /></a></li>
-          <li><a href="https://linkedin.com/" target="_blank"><i className="fa fa-linkedin" aria-hidden="true" /></a></li>
+          <li><a href="https://www.facebook.com/" target="_blank" rel="noreferrer" aria-label="Facebook"><i className="fa fa-facebook" aria-hidden="true" /></a></li>
+          <li><a href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="Instagram"><i className="fa fa-instagram" aria-hidden="true" /></a></li>
+          <li><a href="https://twitter.com/" target="_blank" rel="noreferrer" aria-label="Twitter"><i className="fa fa-twitter" aria-hidden="true" /></a></li>
+          <li><a href="https://linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><i className="fa fa-linkedin" aria-hidden="true" /></a></li>
         </ul>
       </div>
     </div>

@@ -36,7 +36,16 @@ function Experience() {
                 <p>2024: World Quant University</p>
               </div>
             </li>
-            
+            <li className="timeline-item" data-aos="fade-up" data-aos-duration={2000} data-aos-delay={600}>
+              <div className="timeline-info">
+                <span>2026 </span>
+              </div>
+              <div className="timeline-content">
+                <h5 className="timeline-title">AWS Solutions Architect<span className="sub">- 
+</span></h5>
+                <p>2026: Amazon Web Services</p>
+              </div>
+            </li>
           </ul>
         </div>
       </div>
@@ -51,26 +60,41 @@ function Experience() {
               <div className="timeline-content">
                 <h5 className="timeline-title">SwarmPayTech
 
-<span className="sub">- Team Leader</span></h5>
+<span className="sub">- Team Leader / Full Stack Developer</span></h5>
               
               </div>
             </li>
+
+
             <li className="timeline-item">
               <div className="timeline-info">
-                <span>January 23, 2020 - 2024</span>
+                <span>January 20, 2020 - 2023</span>
               </div>
               <div className="timeline-content">
-                <h5 className="timeline-title">Transhumantec  <span className="sub">Full Stack</span>
+                <h5 className="timeline-title">Transhumantec  <span className="sub">Frontend Developer</span>
                 </h5>
                 
               </div>
             </li>
+
             <li className="timeline-item">
               <div className="timeline-info">
-                <span>July 23, 2018 - 2020</span>
+                <span>January 13, 2019 - 2020</span>
               </div>
               <div className="timeline-content">
-                <h5 className="timeline-title">IT Associate <span className="sub">- Jr. Developer</span>
+                <h5 className="timeline-title">Tehila Pharmaceuticals  <span className="sub">Full Stack Web Developer </span>
+                </h5>
+                
+              </div>
+            </li>
+
+
+            <li className="timeline-item">
+              <div className="timeline-info">
+                <span>July 2, 2017 - 2019</span>
+              </div>
+              <div className="timeline-content">
+                <h5 className="timeline-title">Let's Chat <span className="sub">- IT Associate </span>
                 </h5>
                
               </div>

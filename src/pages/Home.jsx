@@ -3,11 +3,8 @@ import React from 'react'
 import About from '../components/About'
 import Portfolio from '../components/Portfolio'
 
-import Sidebar from '../components/Sidebar'
 import Experience from '../components/Experience'
 import Contact from '../components/Contact'
-
-import fter from '../components/fter'
 
 function Home() {
   return (
@@ -28,7 +25,7 @@ function Home() {
           <h2 className="ms-hero-title title-right-overflow"><span>Hello, <br /> I am<br /> <span className="name">&nbsp;Mabuto Panganai</span></span>
           </h2>
           <p className="ms-hero-detail">My journey into web design and development started with a love for both art and technology, which led me to pursue a career where I could blend these interests seamlessly.</p>
-          <a href="assets/img/portfolio/Panganai_mabuto_resume.pdf" target="_blank" className="ms-learn-more-right">
+          <a href="assets/img/portfolio/PanganaiMabuto_Resume..pdf" target="_blank" className="ms-learn-more-right">
             <span className="text">Download CV</span>
           </a>
         </div>
@@ -38,7 +35,7 @@ function Home() {
           </div>
         </div>
         <div className="ms-hero-name">
-          <h3><span>Web Developer</span></h3>
+          <h3><span>Full Stack Developer</span></h3>
         </div>
       </div>
       <div className="art" />
@@ -224,7 +221,7 @@ function Home() {
               <div className="d-flex bd-highlight">
                 {/* Profile Picture */}
                 <div className="ms-img-cont">
-                  <img src="assets/img/chat/profile_02.jpg" className="ms-user-img" alt="Profile image" />
+                  <img src="assets/img/chat/profile_02.jpg" className="ms-user-img" alt="Mabuto Assistant" />
                   <span className="ms-status-icon" />
                 </div>
                 {/* Display Name & Last Seen */}
@@ -242,7 +239,7 @@ function Home() {
               <div className="d-flex bd-highlight">
                 {/* Profile Picture */}
                 <div className="ms-img-cont">
-                  <img src="assets/img/chat/profile_01.jpg" className="ms-user-img" alt="Profile image" />
+                  <img src="assets/img/chat/profile_01.jpg" className="ms-user-img" alt="Mabuto" />
                   <span className="ms-status-icon ms-online" />
                 </div>
                 {/* Display Name & Last Seen */}

@@ -7,7 +7,6 @@ import About from './components/About'
 import Contact from './components/Contact'
 import Experience from './components/Experience'
 import Portfolio from './components/Portfolio'
-import bootom from './components/bootom'
 
 function App() {
   return (
